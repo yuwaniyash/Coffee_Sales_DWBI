@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D2ABAB84-BF74-430A-B69E-9DC6D40DDA17}") = "CoffeeSales_SSAS", "CoffeeSales_SSAS\CoffeeSales_SSAS.dwproj", "{8DB2A367-333B-22F1-E1A6-FF532934F873}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8DB2A367-333B-22F1-E1A6-FF532934F873}.Development|Default.ActiveCfg = Development
+		{8DB2A367-333B-22F1-E1A6-FF532934F873}.Development|Default.Build.0 = Development
+		{8DB2A367-333B-22F1-E1A6-FF532934F873}.Development|Default.Deploy.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D3212DB8-20B6-4366-8E50-83B1F44B9F9C}
+	EndGlobalSection
+EndGlobal
