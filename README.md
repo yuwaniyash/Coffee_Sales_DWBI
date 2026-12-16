@@ -3,6 +3,8 @@
 A complete end-to-end Data Warehousing and Business Intelligence project built as part of the **IT3021 - Data Warehousing and Business Intelligence** module at SLIIT.
 
 This project covers the full BI pipeline — from raw OLTP data through ETL processing, data warehousing, OLAP cube development, and interactive Power BI dashboards.
+<img width="1552" height="682" alt="image" src="https://github.com/user-attachments/assets/93ad1ce6-4d93-4651-a9b5-d708c04db6de" />
+<img width="1430" height="688" alt="image" src="https://github.com/user-attachments/assets/1e8dae1c-dccb-4052-911c-4e0dfeed7e59" />
 
 ---
 
