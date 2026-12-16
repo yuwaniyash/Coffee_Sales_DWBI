@@ -115,7 +115,7 @@ Built on `Coffee_Sales_DW` as the data source. The cube links `Fact_Sales` to al
 
 ## 📈 Power BI Reports
 
-Connected to `Coffee_Sales_DW` via SQL Server (Import mode). Published to [Power BI Service](https://app.powerbi.com).
+Connected to `Coffee_Sales_DW` via SQL Server (Import mode). Published to [Power BI Service]([https://app.powerbi.com](https://app.powerbi.com/groups/me/reports/4146eaa2-450d-4176-966b-26fabd6fdbf0/3f7ed8d5876a87370c5a?experience=power-bi)).
 
 | Report | Type | Key Insight |
 |---|---|---|
